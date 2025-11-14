@@ -1,0 +1,35 @@
+{
+  "name": "ts-template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc --build --clean && tsc",
+    "start2": "node dist/index.js",
+    "start": "pm2 start dist/index.js --name crawler",
+    "log": "pm2 logs crawler",
+    "stop": "pm2 stop crawler",
+    "clear": "tsc --build --clean"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zesion21/ts-template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/zesion21/ts-template/issues"
+  },
+  "homepage": "https://github.com/zesion21/ts-template#readme",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "pm2": "^6.0.13",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "log4js": "^6.9.1"
+  }
+}
